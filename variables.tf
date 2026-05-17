@@ -8,3 +8,4 @@ variable "bucket_name" {
   description = "Demo bucket created by Terraform"
   type        = string
 }
+
